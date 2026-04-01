@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Childhood S.I.N. Bingo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <div class="subtitle-top">🇵🇭 HUMAN BINGO GAME</div>
+      <h1 class="main-title">
+        <span class="childhood">Childhood</span>
+        <span class="sin">S.I.N.</span>
+      </h1>
+      <p class="tagline">Walang judgment zone — amin-amin tayo ngayon!</p>
+      <div class="instruction-pill">
+        Hanapin ang taong may ✓ — ipirma mo ang square!
+      </div>
+    </header>
+
+    <main>
+      <div id="bingo-board" class="board">
+        <!-- Cells will be generated here by JS -->
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-step">
+        <div class="step-num">1</div>
+        <p>Lakad-lakad at tanungin ang mga katabi mo kung nagawa nila ang nasa kahit aling square.</p>
+      </div>
+      <div class="footer-step">
+        <div class="step-num">2</div>
+        <p>Kung oo, ipirma nila ang square. <strong>Isa lang pirma per tao!</strong></p>
+      </div>
+      <div class="footer-step">
+        <div class="step-num">3</div>
+        <p>Makakuha ng 7 na guilty squares — sigaw ng <strong>BINGO! 🎉</strong></p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Bingo Modal -->
+  <div id="bingo-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>BINGO! 🎉</h2>
+      <p>Congratulations, makasalanan ka rin pala!</p>
+      <button id="restart-btn" class="btn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
